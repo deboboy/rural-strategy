@@ -153,6 +153,24 @@ sources:
       systems and corrections departments to a state employee health plan —
       further evidence the referral-tracking infrastructure is national and
       in production at payer scale.
+  - title: "Community Information Exchange (CIE) Overview — Oregon Health Authority (OHA), 2026 (Unite Us contract + 1115 waiver closed-loop referral requirement)"
+    url: https://www.oregon.gov/oha/hpa/ohit/pages/cie-overview.aspx
+    note: >-
+      A state Medicaid program now mandates loop closure: Oregon's 2022–2027 1115
+      Medicaid waiver requires closed-loop referrals to deliver health-related
+      social needs (HRSN) services, and OHA signed a contract with Unite Us
+      ("Connect Oregon") in August 2026 to provide CIE statewide at no cost to
+      partners including community-based organizations, FQHCs, the nine federally
+      recognized Tribes and Indian Health Care Providers, counties/local public
+      health, and Medicaid Open Card HRSN providers, with staged rollout to Open
+      Card HRSN providers starting December 2026 (a parallel Findhelp contract is
+      expected early 2027). CIE is available in all 36 Oregon counties through the
+      coordinated care organizations; in 2026, five CCOs required CIE use by HRSN
+      service providers (with an exceptions process). Extends the closed-loop
+      referral buyer set from health systems, corrections departments, and a state
+      employee health plan to a state Medicaid agency that requires tracked-to-
+      completion referrals by waiver — the strongest policy-level evidence that
+      closed-loop coordination is a national model, not a single-vendor pattern.
 ---
 
 ## Verdict per sub-question
@@ -161,7 +179,7 @@ sources:
 CHW interventions have strong national evidence, including randomized trials (IMPaCT: ~$2,500 saved/patient in year 1, 66% of hospital days vs matched controls) and AHRQ's documentation of pay-for-performance closed-loop models. The closed-loop referral concept itself is an established quality-improvement framework (AHRQ care-coordination literature; peer-reviewed work on closed-loop social-care referrals). Evidence specifically combining all three tiers (CHW → nurse → telehealth provider with loop closure) in US rural settings is thinner but the components are each well-evidenced.
 
 ### (b) Already practiced nationally? — PARTIALLY
-Named programs practice close variants: Pathways Community HUB / PCHI (CHW "pathways" tracked to completion, nationally certified, used in many communities), IMPaCT (evidence-based CHW program), and closed-loop referral platforms (Unite Us, findhelp, NowPow) used by health systems nationwide — e.g., Sarasota Memorial's Unite Us deployment (Oct 2026) tracks referrals to confirmed completion and reports reduced readmissions; separately, Hawai'i's Department of Corrections and Rehabilitation adopted Findhelp's statewide closed-loop network (Nov 2026), spanning 470+ community organizations. Most recently, the North Carolina State Health Plan (540,000 state-funded members) began a statewide rollout of Infina Connect's ICC closed-loop care-coordination platform through its Preferred Provider Program, targeting full deployment by Jan 1, 2027 (Nov 2026) — closed-loop tracking now reaching a state employee health plan. However, no widely adopted national program combines CHW identification, nurse screening/onboarding, telehealth provider treatment, and mandatory loop closure back to the CHW as a single integrated, tracked workflow — practice is fragmented across these actors.
+Named programs practice close variants: Pathways Community HUB / PCHI (CHW "pathways" tracked to completion, nationally certified, used in many communities), IMPaCT (evidence-based CHW program), and closed-loop referral platforms (Unite Us, findhelp, NowPow) used by health systems nationwide — e.g., Sarasota Memorial's Unite Us deployment (Oct 2026) tracks referrals to confirmed completion and reports reduced readmissions; separately, Hawai'i's Department of Corrections and Rehabilitation adopted Findhelp's statewide closed-loop network (Nov 2026), spanning 470+ community organizations. Most recently, the North Carolina State Health Plan (540,000 state-funded members) began a statewide rollout of Infina Connect's ICC closed-loop care-coordination platform through its Preferred Provider Program, targeting full deployment by Jan 1, 2027 (Nov 2026) — closed-loop tracking now reaching a state employee health plan. At the policy layer, Oregon's 2022–2027 1115 Medicaid waiver requires closed-loop referrals to deliver health-related social needs (HRSN) services, and the Oregon Health Authority contracted with Unite Us in Aug 2026 to operate a statewide Community Information Exchange at no cost to partners in all 36 counties, with rollout to Medicaid Open Card HRSN providers from Dec 2026 — a state Medicaid program now mandating tracked-to-completion referrals. However, no widely adopted national program combines CHW identification, nurse screening/onboarding, telehealth provider treatment, and mandatory loop closure back to the CHW as a single integrated, tracked workflow — practice is fragmented across these actors.
 
 ### (c) Feasible under national policy? — PARTIALLY
 Medicare now reimburses CHW-delivered Community Health Integration services (CPT 98160–98162 / G0019, G0022, G0023, G0024, G0322 as of CY2024 PFS), and CHWs may be employed by a community-based organization under general supervision — so the model's billing skeleton exists nationally. The CY2026 PFS final rule (effective Jan 1, 2026) further widened the CHI pathway: MFTs and MHCs can serve as auxiliary personnel, behavioral-health visits can initiate CHI, and the G0019 qualifying-service definition now covers any unmet upstream driver — making it easier for safety-net and behavioral-health practices in rural areas to stand up the CHW tier. But Medicaid CHW coverage is state-by-state (certification, scope, and payment pathways vary widely per NASHP/KFF), and the $50B CMS Rural Health Transformation Program (awards to all 50 states from 2026, ~$200M average first-year) provides grant, not sustained fee-for-service, funding — the Year 2 RHTP awards (Nov 9, 2026) confirmed the program continues at $10B/yr to all 50 states (Washington's Year 2 award: $177.06M, down from $181.26M), now informed by each state's documented implementation progress. Feasibility is real but uneven by state and dependent on braided funding.
