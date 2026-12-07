@@ -19,6 +19,7 @@ Overall verdict: PARTIALLY SUPPORTED (confidence: medium)
 - Systematic review of community-to-facility neonatal referral completion — https://pmc.ncbi.nlm.nih.gov/articles/PMC4589085/ — CHW referral completion 34–97% (median 74%); US rural-specific data thinner.
 - Care Coordination (AHRQ) — https://www.ahrq.gov/ncepcr/research/care-coordination/index.html — AHRQ framing of care coordination as core quality lever.
 - Strengthening Access to CHW Services in NY Through Medicaid (CHCS) — https://www.chcs.org/strengthening-access-to-community-health-worker-services-in-new-york-through-medicaid/ — Medicare CHI (2024) plus growing state Medicaid pathways; coverage still state-specific.
+- West Virginia Rural Health Transformation Program — Released Awards (WV Dept. of Health, Nov 2026) — https://health.wv.gov/sites/default/files/2026-11/RHTP%20Awards%20-%20Released.pdf — RHTP grants funding the referral layer directly: Unite Us $1,270,000 statewide for a closed-loop referral network ("Integration Wellness (Closed Loop Referrals)") and IBM $6,623,398 for the state "Data Spine" all RHTP grantees connect to.
 ## Claim 2 — Multimodal, native-language patient intake for US rural healthcare access
 
 - Access to Care Among Adults with Limited English Proficiency — https://pmc.ncbi.nlm.nih.gov/articles/PMC9971409/ — National survey analysis found adults with LEP were much more likely to lack a usual source of care and miss preventive services; the study reports 25.6 million LEP individuals in the US.
@@ -99,3 +100,7 @@ Overall verdict: PARTIALLY SUPPORTED (confidence: medium)
 - **Benefits of Remote Patient Monitoring | Healthie**
   https://www.gethealthie.com/glossary/remote-monitoring
   Healthie says remote monitoring can use wearable devices, mobile apps, and home-based monitoring devices, and that data are transmitted to clinicians for decision-making. This is evidence of a platform layer that can support BYOD workflows.
+
+- **States Are Investing Billions in Remote Monitoring Through RHTP (Alliance for Connected Care, Aug 17, 2026)**
+  https://connectwithcare.org/wp-content/uploads/2026/09/REPORT-States-Are-Investing-Billions-in-Remote-Monitoring-Through-RHTP.pdf
+  Industry-coalition analysis of state RHTP plans: nearly all 50 states included remote monitoring; 22 states with ~$240M remote-monitoring-specific funding and 35 states with $2.4B+ in adjacent opportunities. Read as industry-sponsored evidence of funding scale.

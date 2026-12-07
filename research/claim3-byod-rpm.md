@@ -78,6 +78,20 @@ sources:
   - title: "Benefits of Remote Patient Monitoring | Healthie"
     url: "https://www.gethealthie.com/glossary/remote-monitoring"
     note: "Healthie says remote monitoring can use wearable devices, mobile apps, and home-based monitoring devices, and that data are transmitted to clinicians for decision-making. This is evidence of a platform layer that can support BYOD workflows."
+  - title: "States Are Investing Billions in Remote Monitoring Through RHTP (Alliance for Connected Care, Aug 17, 2026)"
+    url: https://connectwithcare.org/wp-content/uploads/2026/09/REPORT-States-Are-Investing-Billions-in-Remote-Monitoring-Through-RHTP.pdf
+    note: >-
+      Industry-coalition analysis of state Rural Health Transformation Program
+      plans and procurements (Year 1): nearly all 50 states included remote
+      monitoring in their RHTP plans; 22 states announced or awarded about
+      $240M in remote-monitoring-specific funding, and 35 states announced
+      specific dollar figures for opportunities that may fund remote monitoring,
+      totaling over $2.4B. The report's warning — that the then-proposed CY2027
+      PFS third-party staffing rule would strand vendor-run rural RPM programs —
+      was largely defused when CMS finalized that requirement with a delay to
+      Jan 1, 2029, leaving third-party staffing permitted through 2028. Read as
+      industry-sponsored evidence of funding scale, not as independent outcome
+      data.
 ---
 
 # Claim 3: BYOD RPM nationally applicable for U.S. rural populations
@@ -98,7 +112,7 @@ BYOD RPM is nationally feasible and increasingly practical, but it is not unifor
 ## (b) National RPM reimbursement landscape
 **Verdict: SUPPORTED**
 
-**Rationale:** CMS clearly covers remote patient monitoring in Medicare and breaks it into setup, device supply, and treatment-management components. CMS also states the same payment logic applies regardless of the specific device type, and the agency’s MLN guidance ties RPM/RTM to secure electronic transmission, consent, and day-count rules. RTM is also a standing Medicare code family, so nationally there is a reimbursement pathway for both physiologic RPM and therapeutic monitoring. The CY2026 PFS final rule adds short-duration codes 99445 and 99470 (effective Jan 1, 2026), so a rural practice can now bill for monitoring periods as short as 2 days and management under 20 minutes — directly easing the ramp-up burden for low-volume rural RPM programs. The CY2027 PFS final rule (CMS-1848-F, issued Nov 4, 2026, effective Jan 1, 2027) finalized tightening of the remote-monitoring rules — a separately reportable face-to-face initiating visit (in person or by telehealth) is now required before RPM/RTM onset, and RTM is limited to established patients; both are conditions of payment. CMS also finalized practice-expense reductions to the device-supply/setup codes (99445, 99453, 99454, 98975–98977, 98984, 98985), phased in at no more than 19%/year, while leaving the treatment-management codes uncut, and did not adopt the floated consolidation of the 17 RPM/RTM codes into 4 G-codes. Critically for community-based and CHW-staffed monitoring models, the proposed direct-employee clinical-staff requirement was finalized but delayed to Jan 1, 2029, so third-party staffing remains permitted through Dec 31, 2028. The reimbursement pathway itself remains intact; the 2029 staffing deadline is the key structural watch item, and the new initiating-visit requirement is a modest ramp-up step (satisfiable by an existing visit, and by telehealth through 12/31/2027).
+**Rationale:** CMS covers RPM in Medicare in setup, device-supply, and treatment-management components, applying the same payment logic regardless of device type (MLN901705 ties RPM/RTM to secure transmission, consent, and day-count rules); RTM is a standing code family, so both physiologic RPM and therapeutic monitoring have a national pathway. CY2026 PFS added short-duration codes 99445 (2–15 days, ~$47) and 99470 (~$26), easing the ramp-up burden for low-volume rural programs. The CY2027 PFS final rule (CMS-1848-F, issued Nov 4, 2026, effective Jan 1, 2027) requires a separately reportable face-to-face initiating visit (in person or telehealth) before RPM/RTM onset and limits RTM to established patients; it cut device-supply/setup practice expense by ≤19%/yr, left treatment-management codes uncut, and did not adopt the floated 4-G-code bundling. Critically, the direct-employee clinical-staff requirement was finalized but delayed to Jan 1, 2029, so third-party staffing is permitted through 2028. Outside Medicare, RHTP is now the largest dedicated rural remote-monitoring funding channel: an Alliance for Connected Care analysis (Aug 17, 2026) counts nearly all 50 states including RM in their RHTP plans, 22 states with ~$240M RM-specific funding and 35 states with $2.4B+ in adjacent opportunities, and West Virginia’s released awards (Nov 2026) include an explicit “Outpatient — Remote Patient Monitoring” initiative. Reimbursement is intact and grant funding is real; the binding constraint stays patient-side access.
 
 **3 strongest sources:**
 1. CMS Remote Patient Monitoring page — Medicare broadly covers RPM and defines the core components
