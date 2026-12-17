@@ -1,4 +1,7 @@
 {
+  "engines": {
+    "node": "24.x"
+  },
   "name": "rural-healthcare-transformation",
   "version": "1.0.0",
   "private": true,
